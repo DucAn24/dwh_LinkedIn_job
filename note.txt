@@ -1,0 +1,24 @@
+i am a data engineer, help me to build data warehouse in sql for this data
+
+## Suggested Business Requirements for LinkedIn Job Data Warehouse:
+
+1.  **Job Market Trends Analysis:**
+    *   What are the top 10 most in-demand skills in the IT industry in the US over the last year?
+    *   How has the number of remote job postings changed month-over-month?
+    *   Which cities have shown the highest growth in job postings for data scientists in the past quarter?
+    *   What is the distribution of job postings across different experience levels (e.g., Entry, Mid, Senior) for software engineers?
+
+2.  **Salary and Compensation Insights:**
+    *   What is the average salary range for a Project Manager role in California compared to Texas?
+    *   How do salaries for jobs requiring 'Python' compare to those requiring 'Java' within the finance industry?
+    *   Which benefits are most commonly offered alongside jobs in the healthcare sector?
+
+3.  **Company Hiring Patterns:**
+    *   Which companies post the most jobs in the 'Renewable Energy' sector?
+    *   What are the primary skills sought by companies with 1000-5000 employees?
+    *   How does the geographic distribution of job postings for 'Company X' look?
+
+4.  **Skill Demand and Supply:**
+    *   Which industries have the highest demand for 'Cloud Computing' skills?
+    *   Are there emerging skills appearing frequently in recent job postings?
+

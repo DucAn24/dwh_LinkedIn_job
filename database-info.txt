@@ -1,0 +1,159 @@
+this is all about csv files information from kaggle dataset "https://www.kaggle.com/datasets/arshkon/linkedin-job-postings/data"
+
+postings data info
+
+Data columns (total 31 columns):
+ #   Column                      Non-Null Count   Dtype  
+---  ------                      --------------   -----  
+ 0   job_id                      123849 non-null  int64  
+ 1   company_name                122130 non-null  object 
+ 2   title                       123849 non-null  object 
+ 3   description                 123842 non-null  object 
+ 4   max_salary                  29793 non-null   float64
+ 5   pay_period                  36073 non-null   object 
+ 6   location                    123849 non-null  object 
+ 7   company_id                  122132 non-null  float64
+ 8   views                       122160 non-null  float64
+ 9   med_salary                  6280 non-null    float64
+ 10  min_salary                  29793 non-null   float64
+ 11  formatted_work_type         123849 non-null  object 
+ 12  applies                     23320 non-null   float64
+ 13  original_listed_time        123849 non-null  float64
+ 14  remote_allowed              15246 non-null   float64
+ 15  job_posting_url             123849 non-null  object 
+ 16  application_url             87184 non-null   object 
+ 17  application_type            123849 non-null  object 
+ 18  expiry                      123849 non-null  float64
+ 19  closed_time                 1073 non-null    float64
+ 20  formatted_experience_level  94440 non-null   object 
+ 21  skills_desc                 2439 non-null    object 
+ 22  listed_time                 123849 non-null  float64
+ 23  posting_domain              83881 non-null   object 
+ 24  sponsored                   123849 non-null  int64  
+ 25  work_type                   123849 non-null  object 
+ 26  currency                    36073 non-null   object 
+ 27  compensation_type           36073 non-null   object 
+ 28  normalized_salary           36073 non-null   float64
+ 29  zip_code                    102977 non-null  float64
+ 30  fips                        96434 non-null   float64
+dtypes: float64(14), int64(2), object(15)
+
+companies data info
+
+RangeIndex: 24473 entries, 0 to 24472
+Data columns (total 10 columns):
+ #   Column        Non-Null Count  Dtype  
+---  ------        --------------  -----  
+ 0   company_id    24473 non-null  int64  
+ 1   name          24472 non-null  object 
+ 2   description   24176 non-null  object 
+ 3   company_size  21699 non-null  float64
+ 4   state         24451 non-null  object 
+ 5   country       24473 non-null  object 
+ 6   city          24472 non-null  object 
+ 7   zip_code      24445 non-null  object 
+ 8   address       24451 non-null  object 
+ 9   url           24473 non-null  object 
+dtypes: float64(1), int64(1), object(8)
+
+company_industries data info
+RangeIndex: 24375 entries, 0 to 24374
+Data columns (total 2 columns):
+ #   Column      Non-Null Count  Dtype 
+---  ------      --------------  ----- 
+ 0   company_id  24375 non-null  int64 
+ 1   industry    24375 non-null  object
+dtypes: int64(1), object(1)
+
+company_specialties data info
+
+RangeIndex: 169387 entries, 0 to 169386
+Data columns (total 2 columns):
+ #   Column      Non-Null Count   Dtype 
+---  ------      --------------   ----- 
+ 0   company_id  169387 non-null  int64 
+ 1   speciality  169387 non-null  object
+dtypes: int64(1), object(1)
+memory usage: 2.6+ MB
+company_employees_count data info
+
+RangeIndex: 35787 entries, 0 to 35786
+Data columns (total 4 columns):
+ #   Column          Non-Null Count  Dtype
+---  ------          --------------  -----
+ 0   company_id      35787 non-null  int64
+ 1   employee_count  35787 non-null  int64
+ 2   follower_count  35787 non-null  int64
+ 3   time_recorded   35787 non-null  int64
+dtypes: int64(4)
+memory usage: 1.1 MB
+benefits data info
+
+RangeIndex: 67943 entries, 0 to 67942
+Data columns (total 3 columns):
+ #   Column    Non-Null Count  Dtype 
+---  ------    --------------  ----- 
+ 0   job_id    67943 non-null  int64 
+ 1   inferred  67943 non-null  int64 
+ 2   type      67943 non-null  object
+dtypes: int64(2), object(1)
+memory usage: 1.6+ MB
+job_industries data info
+
+RangeIndex: 164808 entries, 0 to 164807
+Data columns (total 2 columns):
+ #   Column       Non-Null Count   Dtype
+---  ------       --------------   -----
+ 0   job_id       164808 non-null  int64
+ 1   industry_id  164808 non-null  int64
+dtypes: int64(2)
+memory usage: 2.5 MB
+job_skills data info
+
+RangeIndex: 213768 entries, 0 to 213767
+Data columns (total 2 columns):
+ #   Column     Non-Null Count   Dtype 
+---  ------     --------------   ----- 
+ 0   job_id     213768 non-null  int64 
+ 1   skill_abr  213768 non-null  object
+dtypes: int64(1), object(1)
+memory usage: 3.3+ MB
+salaries data info
+
+RangeIndex: 40785 entries, 0 to 40784
+Data columns (total 8 columns):
+ #   Column             Non-Null Count  Dtype  
+---  ------             --------------  -----  
+ 0   salary_id          40785 non-null  int64  
+ 1   job_id             40785 non-null  int64  
+ 2   max_salary         33947 non-null  float64
+ 3   med_salary         6838 non-null   float64
+ 4   min_salary         33947 non-null  float64
+ 5   pay_period         40785 non-null  object 
+ 6   currency           40785 non-null  object 
+ 7   compensation_type  40785 non-null  object 
+dtypes: float64(3), int64(2), object(3)
+memory usage: 2.5+ MB
+industries data info
+
+RangeIndex: 422 entries, 0 to 421
+Data columns (total 2 columns):
+ #   Column         Non-Null Count  Dtype 
+---  ------         --------------  ----- 
+ 0   industry_id    422 non-null    int64 
+ 1   industry_name  388 non-null    object
+dtypes: int64(1), object(1)
+memory usage: 6.7+ KB
+skills data info
+
+RangeIndex: 35 entries, 0 to 34
+Data columns (total 2 columns):
+ #   Column      Non-Null Count  Dtype 
+---  ------      --------------  ----- 
+ 0   skill_abr   35 non-null     object
+ 1   skill_name  35 non-null     object
+dtypes: object(2)
+memory usage: 692.0+ bytes
+
+jobs.job_skill + mappings.shill
+jobs.job_industries + mapping.industries
